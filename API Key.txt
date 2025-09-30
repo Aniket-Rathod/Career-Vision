@@ -1,0 +1,18 @@
+AIzaSyC-8U6Q1AYPl_osbrW08tf36Xl11M_TRnA
+
+API Key - Gamini AI
+
+curl "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=GEMINI_API_KEY" \
+  -H 'Content-Type: application/json' \
+  -X POST \
+  -d '{
+    "contents": [
+      {
+        "parts": [
+          {
+            "text": "Explain how AI works in a few words"
+          }
+        ]
+      }
+    ]
+  }'
